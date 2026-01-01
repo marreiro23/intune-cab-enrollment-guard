@@ -1,0 +1,345 @@
+2025-12-30T02:31:44.444003Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: No cached session for DnsName("google.com")    
+2025-12-30T02:31:44.444749Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: Not resuming any session    
+2025-12-30T02:31:44.444890Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: Sending ClientHello Message {
+    version: TLSv1_0,
+    payload: Handshake {
+        parsed: HandshakeMessagePayload {
+            typ: ClientHello,
+            payload: ClientHello(
+                ClientHelloPayload {
+                    client_version: TLSv1_2,
+                    random: 53dcd8757f6447b484464310a2f5a4209064266a9bcb0760988f4fc22cee8bb4,
+                    session_id: 0bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae,
+                    cipher_suites: [
+                        TLS13_AES_256_GCM_SHA384,
+                        TLS13_AES_128_GCM_SHA256,
+                        TLS13_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_EMPTY_RENEGOTIATION_INFO_SCSV,
+                    ],
+                    compression_methods: [
+                        Null,
+                    ],
+                    extensions: [
+                        ExtendedMasterSecretRequest,
+                        ServerName(
+                            [
+                                ServerName {
+                                    typ: HostName,
+                                    payload: HostName(
+                                        DnsName(
+                                            "google.com",
+                                        ),
+                                    ),
+                                },
+                            ],
+                        ),
+                        SessionTicket(
+                            Request,
+                        ),
+                        NamedGroups(
+                            [
+                                X25519,
+                                secp256r1,
+                                secp384r1,
+                                X25519MLKEM768,
+                            ],
+                        ),
+                        PresharedKeyModes(
+                            [
+                                PSK_DHE_KE,
+                            ],
+                        ),
+                        KeyShare(
+                            [
+                                KeyShareEntry {
+                                    group: X25519,
+                                    payload: fd5993b4a076718e43002344a8b1d0250daee5395cb5cdedc2610ee5554a7850,
+                                },
+                            ],
+                        ),
+                        SignatureAlgorithms(
+                            [
+                                ECDSA_NISTP384_SHA384,
+                                ECDSA_NISTP256_SHA256,
+                                ECDSA_NISTP521_SHA512,
+                                ED25519,
+                                RSA_PSS_SHA512,
+                                RSA_PSS_SHA384,
+                                RSA_PSS_SHA256,
+                                RSA_PKCS1_SHA512,
+                                RSA_PKCS1_SHA384,
+                                RSA_PKCS1_SHA256,
+                            ],
+                        ),
+                        SupportedVersions(
+                            [
+                                TLSv1_3,
+                                TLSv1_2,
+                            ],
+                        ),
+                        CertificateStatusRequest(
+                            Ocsp(
+                                OcspCertificateStatusRequest {
+                                    responder_ids: [],
+                                    extensions: ,
+                                },
+                            ),
+                        ),
+                        EcPointFormats(
+                            [
+                                Uncompressed,
+                            ],
+                        ),
+                    ],
+                },
+            ),
+        },
+        encoded: 010000e8030353dcd8757f6447b484464310a2f5a4209064266a9bcb0760988f4fc22cee8bb4200bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae0014130213011303c02cc02bcca9c030c02fcca800ff0100008b001700000000000f000d00000a676f6f676c652e636f6d00230000000a000a0008001d0017001811ec002d00020101003300260024001d0020fd5993b4a076718e43002344a8b1d0250daee5395cb5cdedc2610ee5554a7850000d001600140503040306030807080608050804060105010401002b00050403040303000500050100000000000b00020100,
+    },
+}    
+2025-12-30T02:31:44.519510Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: Got HRR HelloRetryRequest { legacy_version: TLSv1_2, session_id: 0bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae, cipher_suite: TLS13_AES_256_GCM_SHA384, extensions: [SupportedVersions(TLSv1_3), KeyShare(X25519MLKEM768)] }    
+2025-12-30T02:31:44.520870Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: Sending ClientHello Message {
+    version: TLSv1_2,
+    payload: Handshake {
+        parsed: HandshakeMessagePayload {
+            typ: ClientHello,
+            payload: ClientHello(
+                ClientHelloPayload {
+                    client_version: TLSv1_2,
+                    random: 53dcd8757f6447b484464310a2f5a4209064266a9bcb0760988f4fc22cee8bb4,
+                    session_id: 0bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae,
+                    cipher_suites: [
+                        TLS13_AES_256_GCM_SHA384,
+                        TLS13_AES_128_GCM_SHA256,
+                        TLS13_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_EMPTY_RENEGOTIATION_INFO_SCSV,
+                    ],
+                    compression_methods: [
+                        Null,
+                    ],
+                    extensions: [
+                        ExtendedMasterSecretRequest,
+                        ServerName(
+                            [
+                                ServerName {
+                                    typ: HostName,
+                                    payload: HostName(
+                                        DnsName(
+                                            "google.com",
+                                        ),
+                                    ),
+                                },
+                            ],
+                        ),
+                        SessionTicket(
+                            Request,
+                        ),
+                        NamedGroups(
+                            [
+                                X25519,
+                                secp256r1,
+                                secp384r1,
+                                X25519MLKEM768,
+                            ],
+                        ),
+                        PresharedKeyModes(
+                            [
+                                PSK_DHE_KE,
+                            ],
+                        ),
+                        KeyShare(
+                            [
+                                KeyShareEntry {
+                                    group: X25519MLKEM768,
+                                    payload: 9bc61238ec48502a22d0f21bfa8c4e90ba46f5c83f0f464c3dd8c6c419cdbf6150fc4b76185a5218064b447c47ebd4cb2cd37e11752c870cbf86795d4f8555a01a0f3e90b8b4c373e3b4ac0ac40fc9b5851503cdd712b8c8453e082a91049a8bc14462c75a5a2b417e355195f134882a69cd0da39a60f326ba386df62c99ffe89c4b37414a139d3d6a3518f73fb5d4609d188df133144a665c61b01555070ad64966275990b430c4ee5bacb3e77f39ec00972cbc68e8a30e000cef9cc67561279c7b7e5d8b52f5399807c3b2cf3c3527db2d02053e7342928bb32af643c6a44b9566a724a1b9997981a5ffe76c18434a2fd40228a082dc536b7884a9dc3992f3b03cb65146b2f606e8e83d11324a31443224465367e61e66a62a6395cec1d862676008ca14cd87692700aa79be2641efb1c281a0222121bd0ef8c7eb9c7713aa313a260d39c169bc627f60258d0165c00fc3cc913a4465c759b762582200b3c4338e8b4aa2ed4659fd622a6171cdd868aba56a27afd08a13a4486bc855069667113c9c435b67e8b83cbe060d8ae748acd6cfbd24a0a5227cbe7856688bc74b681dcd8345f3e1bca21734ebc9281dec1fa6666a7afb7a5138bbdf91257f4c95daba14510ca000b60c1168843482716f4092dd4c309fb34d1cba2962a151bd941fd5544ba0d422b99aa34e168d26a73064cc57e5a39716d1b8ec100026442ac4d45e2d4c19d59239ce83cbfe1916f9637c464971202b3700669659791358a806d75c70d9b76f70860eafc86526baa58ea95ade28309933c691a4a84298b46713a2289aada437737a8414916a67272961f5d7701d45a9895c150cb9a733c120bc5921eea33d56e62decd238e1d03cac9210f3ea2eb9d47ce7b136257c5d4d7c70bff013ea479a7a0b9c28c15edea26a9ac9384f8383dcd026eca7c1d7a903c4247b7ca7bae07aaeff079cdb86119ca38be8b44af7534f36017ec5cb103aba0a53017b627312dcd13cab0674e196823138245d7a74f8d1484ac4cdda120050ab5491bb4a8ea6acb2f0176b245524e51a2e6343cc37af7940142ae4c7bcaccdfd769ce346c8195828f435b22f524700a138e37b3b5590b60f00b678ac011b6b3f58dbcabfa48e7d6a1a23236e3a4915ab0cb767c72467b97163c01d62014d19e0964e407a35b5c3331c8fb403b90d216bde09359ff0741ef52840e25e18b9cb40e1aaec6633f157c5d29c56431b74c727568ccbaf7f3422a54c3c171538904896e458935c516dcc137853843ddb433b43c7475e9a2f94c0ba53f0c794798531722f2dbc3a33e21fa26ba545e9719907ac048a87a50477d48a38b8a31b0bf622593345d3541ce9132c50b1bf0e451d159425591cc3846ca2b16bc69f7b4d095c45d92b9e240844c182b64ecc93acbb32a76a888dd0ba12605c96b69fd6fcc32e1804b7092ba49280983444ad9b9efc319ae83a77f04361f073a4a1028b42f7bb11e8a440f665b5100956a991e040236ca5852b59b19a139bd8899cf0343e41340d73018a717cabfc61930f9171c403c79c783b01518d9440bd2fdc026730404db44ded74c1001593878c7be432518692631fcba34ed393e82a12d20b2a65c81ef3047039c3608bb8a35a30d8f6c79dc7378189397268a71f56a7f873b28c1fbf34469c76e616e8d7b58cf98e009e3feedd4beae732a9309c5b5f2206172a9840e0ad29,
+                                },
+                            ],
+                        ),
+                        SignatureAlgorithms(
+                            [
+                                ECDSA_NISTP384_SHA384,
+                                ECDSA_NISTP256_SHA256,
+                                ECDSA_NISTP521_SHA512,
+                                ED25519,
+                                RSA_PSS_SHA512,
+                                RSA_PSS_SHA384,
+                                RSA_PSS_SHA256,
+                                RSA_PKCS1_SHA512,
+                                RSA_PKCS1_SHA384,
+                                RSA_PKCS1_SHA256,
+                            ],
+                        ),
+                        SupportedVersions(
+                            [
+                                TLSv1_3,
+                                TLSv1_2,
+                            ],
+                        ),
+                        CertificateStatusRequest(
+                            Ocsp(
+                                OcspCertificateStatusRequest {
+                                    responder_ids: [],
+                                    extensions: ,
+                                },
+                            ),
+                        ),
+                        EcPointFormats(
+                            [
+                                Uncompressed,
+                            ],
+                        ),
+                    ],
+                },
+            ),
+        },
+        encoded: 01000588030353dcd8757f6447b484464310a2f5a4209064266a9bcb0760988f4fc22cee8bb4200bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae0014130213011303c02cc02bcca9c030c02fcca800ff0100052b001700000000000f000d00000a676f6f676c652e636f6d00230000000a000a0008001d0017001811ec002d00020101003304c604c411ec04c09bc61238ec48502a22d0f21bfa8c4e90ba46f5c83f0f464c3dd8c6c419cdbf6150fc4b76185a5218064b447c47ebd4cb2cd37e11752c870cbf86795d4f8555a01a0f3e90b8b4c373e3b4ac0ac40fc9b5851503cdd712b8c8453e082a91049a8bc14462c75a5a2b417e355195f134882a69cd0da39a60f326ba386df62c99ffe89c4b37414a139d3d6a3518f73fb5d4609d188df133144a665c61b01555070ad64966275990b430c4ee5bacb3e77f39ec00972cbc68e8a30e000cef9cc67561279c7b7e5d8b52f5399807c3b2cf3c3527db2d02053e7342928bb32af643c6a44b9566a724a1b9997981a5ffe76c18434a2fd40228a082dc536b7884a9dc3992f3b03cb65146b2f606e8e83d11324a31443224465367e61e66a62a6395cec1d862676008ca14cd87692700aa79be2641efb1c281a0222121bd0ef8c7eb9c7713aa313a260d39c169bc627f60258d0165c00fc3cc913a4465c759b762582200b3c4338e8b4aa2ed4659fd622a6171cdd868aba56a27afd08a13a4486bc855069667113c9c435b67e8b83cbe060d8ae748acd6cfbd24a0a5227cbe7856688bc74b681dcd8345f3e1bca21734ebc9281dec1fa6666a7afb7a5138bbdf91257f4c95daba14510ca000b60c1168843482716f4092dd4c309fb34d1cba2962a151bd941fd5544ba0d422b99aa34e168d26a73064cc57e5a39716d1b8ec100026442ac4d45e2d4c19d59239ce83cbfe1916f9637c464971202b3700669659791358a806d75c70d9b76f70860eafc86526baa58ea95ade28309933c691a4a84298b46713a2289aada437737a8414916a67272961f5d7701d45a9895c150cb9a733c120bc5921eea33d56e62decd238e1d03cac9210f3ea2eb9d47ce7b136257c5d4d7c70bff013ea479a7a0b9c28c15edea26a9ac9384f8383dcd026eca7c1d7a903c4247b7ca7bae07aaeff079cdb86119ca38be8b44af7534f36017ec5cb103aba0a53017b627312dcd13cab0674e196823138245d7a74f8d1484ac4cdda120050ab5491bb4a8ea6acb2f0176b245524e51a2e6343cc37af7940142ae4c7bcaccdfd769ce346c8195828f435b22f524700a138e37b3b5590b60f00b678ac011b6b3f58dbcabfa48e7d6a1a23236e3a4915ab0cb767c72467b97163c01d62014d19e0964e407a35b5c3331c8fb403b90d216bde09359ff0741ef52840e25e18b9cb40e1aaec6633f157c5d29c56431b74c727568ccbaf7f3422a54c3c171538904896e458935c516dcc137853843ddb433b43c7475e9a2f94c0ba53f0c794798531722f2dbc3a33e21fa26ba545e9719907ac048a87a50477d48a38b8a31b0bf622593345d3541ce9132c50b1bf0e451d159425591cc3846ca2b16bc69f7b4d095c45d92b9e240844c182b64ecc93acbb32a76a888dd0ba12605c96b69fd6fcc32e1804b7092ba49280983444ad9b9efc319ae83a77f04361f073a4a1028b42f7bb11e8a440f665b5100956a991e040236ca5852b59b19a139bd8899cf0343e41340d73018a717cabfc61930f9171c403c79c783b01518d9440bd2fdc026730404db44ded74c1001593878c7be432518692631fcba34ed393e82a12d20b2a65c81ef3047039c3608bb8a35a30d8f6c79dc7378189397268a71f56a7f873b28c1fbf34469c76e616e8d7b58cf98e009e3feedd4beae732a9309c5b5f2206172a9840e0ad29000d001600140503040306030807080608050804060105010401002b00050403040303000500050100000000000b00020100,
+    },
+}    
+2025-12-30T02:31:44.521515Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::conn: Dropping CCS    
+2025-12-30T02:31:44.591142Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: We got ServerHello ServerHelloPayload {
+    extensions: [
+        KeyShare(
+            KeyShareEntry {
+                group: X25519MLKEM768,
+                payload: 616af8cf448ec8cef33d1a74ba6e74203bf80482d4d9a6318a0f62486ac2063e5eacefa992f66354df22b5e36a99a4c3289cb415786e4591a6bfa56956493357572919733d725169317726f8be6a8b313bc21b96dc76c1e157ca6dc3a507b749b212c6631c2241537f0c4b415afe023b3c2ba61fe84ec04617d29fff89ad86f43066dbad913ad58cf0d188bc8fe0091f41d2ef9f95d53556dd423b352604152a555153d5fc49c7e53c653e86d52cbf41d345d162bb2abf8eccfbda852ff61f44c5b9e8881071d6a719b23ecba2694c9bba70f87dc72cd1b4ffa9505a7441e41451a0455972311c47284e5c332ea1b1d3f6e34834c1ebd63e08336a81417711eff3081fa91267321b9e8e2fcf251a363c5ae6cc8c9e22136c3d3a48c7403683b26fd5081a2bb794fbc6fe6b3474af453b6e3640bd01907be08a368778cd3014ebe041f835fc2ee7b253cf5dd9e039b075e5b59d27c47d4ba288604e8ded764cf65ee2dc71992091386d002afc352097b7fe5c0cae69fda0db4ef36b76eed9f90a3cb3fbfe99afaee4fbae385de9b15dcd2779d1554fa816243e36be1793aa0a39b60ffc3fa89ab2109837142c92eb3efdaaeefe5bb2439edd655ea3bed23ef25cbce6485a6302f6da7138ce8e80d59e19f8f8a23534f390c6a9ed754f96cc5c8f0c8a069003cd909b28cf98b8020f69edba2b0b744dadc59392c405e529d391f1b3b6b2be01eb9ae5f1f86d305efda997a3da083991462a01a921b9322a0d0d47c36044551556000eeb1b2239db8c7a51e94f9a50d4f5c6ddaf4138e3e5ba7c1919fd4be0f0b3974744239763c3d95a5e3c2412c8d98d7f899210d2b5d5379201abcfe8ce2d9e207b08e8f8481e749f4c6e2d1573ab1c918c513f91162efba9a120687ab514ee75b15e96275d7bd9630fe0ea784fce1f19f66b42ab433ceb6316594947275176f099ccc308a2f3684edc7da8dce4577ddb2d9980f4b8fa292e351da1216c5656293c69e0f572e88b7fa1553509d786cd06fce510e04ba59225c6333ab04f23dba5f0b338a06ba7432fc9f5bff051a7568481c3e13a4e25687248076a8a5af59f4ef49a91faa8a521b3cfd1548b13963193a088e7bb1e59b0435cab97463d8465fa513bff8b1d0d6554bc4c9fd19a58dea2c344a91ed68d24f5256c2c3e54fd96b615f7f0e1dc1c7549a12f2c70bb3fac7243931737a24b6cfbdda3a0cf1aa88d48bf39354cdf885e0363f674627b315fee264786f00651e3f59c2bec0b4b1aed4deb0e75800ca9a0e8cde5172cf7c98e1b485b8420406687cf99d0bf43467743363412ac23f8740428efccf40eda4f0c5eb042544a3f6e4d65e42f6d54cbc84b0d58d07263e1122dc18bfbcd7e071e22ab754a97f2e83047efed2c3587357ec9d713727ab6f81b7e8cc81708ad22150a574acbe60cebc4209a7c385447d0ad094f48046c3e4054fde6ee7d29e0a4fbf4afa35cc0fd77e1ccf02f7bb0b74f4bd963b97780caeab571f87b776e27a00e06ac98ece4714788d1245c01a43fc11e77d1cafaa0f5b8933364c90b89621199a072788133d5032d5e4311,
+            },
+        ),
+        SupportedVersions(
+            TLSv1_3,
+        ),
+    ],
+    legacy_version: TLSv1_2,
+    random: 21987c199414906be4d9938ad462dc1ad05e9896862706ebb2ccf576c777d370,
+    session_id: 0bb656ad730bb937b29267c8eb2e975a798b8dd39621f994803123698c3441ae,
+    cipher_suite: TLS13_AES_256_GCM_SHA384,
+    compression_method: Null,
+}    
+2025-12-30T02:31:44.591479Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: Using ciphersuite TLS13_AES_256_GCM_SHA384    
+2025-12-30T02:31:44.591662Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::tls13: Not resuming    
+2025-12-30T02:31:44.591692Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::client_conn: EarlyData rejected    
+2025-12-30T02:31:44.594360Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::tls13: TLS1.3 encrypted extensions: []    
+2025-12-30T02:31:44.594425Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::hs: ALPN protocol is None    
+2025-12-30T02:31:44.594774Z TRACE tlspingtest:tlsconnect{server="google.com" timeout=2s}: rustls::client::tls13: Server cert is CertificateChain([CertificateDer(0x30820e4930820d31a003020102021056c74f44a4ce9b190ad981a4fc39c286300d06092a864886f70d01010b0500303b310b3009060355040613025553311e301c060355040a1315476f6f676c65205472757374205365727669636573310c300a06035504031303575232301e170d3235313230333135343932375a170d3236303232353135343932365a30173115301306035504030c0c2a2e676f6f676c652e636f6d3059301306072a8648ce3d020106082a8648ce3d030107034200045a3027508717e6cedc3bdb4fd2898d8b2038771f4d3b2c955e416fd99c371809860c76e1165cc685007c9134983f592ce35708b8fc91378ccc3cf4d03bc8f74ba3820c3630820c32300e0603551d0f0101ff04040302078030130603551d25040c300a06082b06010505070301300c0603551d130101ff04023000301d0603551d0e04160414fa3cf9706f6afa8b37e51eb8916e9e8c3e736d24301f0603551d23041830168014de1b1eed7915d43e3724c321bbec34396d42b230305806082b06010505070101044c304a302106082b060105050730018615687474703a2f2f6f2e706b692e676f6f672f777232302506082b060105050730028619687474703a2f2f692e706b692e676f6f672f7772322e63727430820a0b0603551d1104820a02308209fe820c2a2e676f6f676c652e636f6d82162a2e617070656e67696e652e676f6f676c652e636f6d82092a2e62646e2e64657682152a2e6f726967696e2d746573742e62646e2e64657682122a2e636c6f75642e676f6f676c652e636f6d82182a2e63726f7764736f757263652e676f6f676c652e636f6d82182a2e64617461636f6d707574652e676f6f676c652e636f6d820b2a2e676f6f676c652e6361820b2a2e676f6f676c652e636c820e2a2e676f6f676c652e636f2e696e820e2a2e676f6f676c652e636f2e6a70820e2a2e676f6f676c652e636f2e756b820f2a2e676f6f676c652e636f6d2e6172820f2a2e676f6f676c652e636f6d2e6175820f2a2e676f6f676c652e636f6d2e6272820f2a2e676f6f676c652e636f6d2e636f820f2a2e676f6f676c652e636f6d2e6d78820f2a2e676f6f676c652e636f6d2e7472820f2a2e676f6f676c652e636f6d2e766e820b2a2e676f6f676c652e6465820b2a2e676f6f676c652e6573820b2a2e676f6f676c652e6672820b2a2e676f6f676c652e6875820b2a2e676f6f676c652e6974820b2a2e676f6f676c652e6e6c820b2a2e676f6f676c652e706c820b2a2e676f6f676c652e7074820f2a2e676f6f676c65617069732e636e82112a2e676f6f676c65766964656f2e636f6d820c2a2e677374617469632e636e82102a2e677374617469632d636e2e636f6d820f676f6f676c65636e617070732e636e82112a2e676f6f676c65636e617070732e636e8211676f6f676c65617070732d636e2e636f6d82132a2e676f6f676c65617070732d636e2e636f6d820c676b65636e617070732e636e820e2a2e676b65636e617070732e636e8212676f6f676c65646f776e6c6f6164732e636e82142a2e676f6f676c65646f776e6c6f6164732e636e82107265636170746368612e6e65742e636e82122a2e7265636170746368612e6e65742e636e82107265636170746368612d636e2e6e657482122a2e7265636170746368612d636e2e6e6574820b7769646576696e652e636e820d2a2e7769646576696e652e636e8211616d7070726f6a6563742e6f72672e636e82132a2e616d7070726f6a6563742e6f72672e636e8211616d7070726f6a6563742e6e65742e636e82132a2e616d7070726f6a6563742e6e65742e636e8217676f6f676c652d616e616c79746963732d636e2e636f6d82192a2e676f6f676c652d616e616c79746963732d636e2e636f6d8217676f6f676c65616473657276696365732d636e2e636f6d82192a2e676f6f676c65616473657276696365732d636e2e636f6d8211676f6f676c65766164732d636e2e636f6d82132a2e676f6f676c65766164732d636e2e636f6d8211676f6f676c65617069732d636e2e636f6d82132a2e676f6f676c65617069732d636e2e636f6d8215676f6f676c656f7074696d697a652d636e2e636f6d82172a2e676f6f676c656f7074696d697a652d636e2e636f6d8212646f75626c65636c69636b2d636e2e6e657482142a2e646f75626c65636c69636b2d636e2e6e657482182a2e666c732e646f75626c65636c69636b2d636e2e6e657482162a2e672e646f75626c65636c69636b2d636e2e6e6574820e646f75626c65636c69636b2e636e82102a2e646f75626c65636c69636b2e636e82142a2e666c732e646f75626c65636c69636b2e636e82122a2e672e646f75626c65636c69636b2e636e8211646172747365617263682d636e2e6e657482132a2e646172747365617263682d636e2e6e6574821d676f6f676c6574726176656c616473657276696365732d636e2e636f6d821f2a2e676f6f676c6574726176656c616473657276696365732d636e2e636f6d8218676f6f676c6574616773657276696365732d636e2e636f6d821a2a2e676f6f676c6574616773657276696365732d636e2e636f6d8217676f6f676c657461676d616e616765722d636e2e636f6d82192a2e676f6f676c657461676d616e616765722d636e2e636f6d8218676f6f676c6573796e6469636174696f6e2d636e2e636f6d821a2a2e676f6f676c6573796e6469636174696f6e2d636e2e636f6d82242a2e736166656672616d652e676f6f676c6573796e6469636174696f6e2d636e2e636f6d82166170702d6d6561737572656d656e742d636e2e636f6d82182a2e6170702d6d6561737572656d656e742d636e2e636f6d820b677674312d636e2e636f6d820d2a2e677674312d636e2e636f6d820b677674322d636e2e636f6d820d2a2e677674322d636e2e636f6d820b326d646e2d636e2e6e6574820d2a2e326d646e2d636e2e6e65748214676f6f676c65666c69676874732d636e2e6e657482162a2e676f6f676c65666c69676874732d636e2e6e6574820c61646d6f622d636e2e636f6d820e2a2e61646d6f622d636e2e636f6d82192a2e67656d696e692e636c6f75642e676f6f676c652e636f6d8214676f6f676c6573616e64626f782d636e2e636f6d82162a2e676f6f676c6573616e64626f782d636e2e636f6d821e2a2e736166656e75702e676f6f676c6573616e64626f782d636e2e636f6d820d2a2e677374617469632e636f6d82142a2e6d65747269632e677374617469632e636f6d820a2a2e677674312e636f6d82112a2e67637063646e2e677674312e636f6d820a2a2e677674322e636f6d820e2a2e6763702e677674322e636f6d82102a2e75726c2e676f6f676c652e636f6d82162a2e796f75747562652d6e6f636f6f6b69652e636f6d820b2a2e7974696d672e636f6d820a61692e616e64726f6964820b616e64726f69642e636f6d820d2a2e616e64726f69642e636f6d82132a2e666c6173682e616e64726f69642e636f6d8204672e636e82062a2e672e636e8204672e636f82062a2e672e636f8206676f6f2e676c820a7777772e676f6f2e676c8214676f6f676c652d616e616c79746963732e636f6d82162a2e676f6f676c652d616e616c79746963732e636f6d820a676f6f676c652e636f6d8212676f6f676c65636f6d6d657263652e636f6d82142a2e676f6f676c65636f6d6d657263652e636f6d820867677068742e636e820a2a2e67677068742e636e820a75726368696e2e636f6d820c2a2e75726368696e2e636f6d8208796f7574752e6265820b796f75747562652e636f6d820d2a2e796f75747562652e636f6d82116d757369632e796f75747562652e636f6d82132a2e6d757369632e796f75747562652e636f6d8214796f7574756265656475636174696f6e2e636f6d82162a2e796f7574756265656475636174696f6e2e636f6d820f796f75747562656b6964732e636f6d82112a2e796f75747562656b6964732e636f6d820579742e626582072a2e79742e6265821a616e64726f69642e636c69656e74732e676f6f676c652e636f6d82132a2e616e64726f69642e676f6f676c652e636e82122a2e6368726f6d652e676f6f676c652e636e82162a2e646576656c6f706572732e676f6f676c652e636e82152a2e616973747564696f2e676f6f676c652e636f6d30130603551d20040c300a3008060667810c01020130360603551d1f042f302d302ba029a0278625687474703a2f2f632e706b692e676f6f672f7772322f6f4246595961687a6756492e63726c30820105060a2b06010401d6790204020481f60481f300f1007700969764bf555897adf743876837084277e9f03ad5f6a4f3366e46a43f0fcaa9c60000019ae51ef7f00000040300483046022100a532d65e19cee357eb0bea4772460cf1b54f8f166f3033edf8c21b1a67358b580221009e9cbb9e95d441f3c962bd72d6a2e1102c6a25f7c81e3146cc97e91fa5ca274a00760016832dabf0a9250f0ff03aa545ffc8bfc823d0874bf6042927f8e71f3313f5fa0000019ae51ef7f70000040300473045022100d5daff8b3bb4c571967f6c94cd8df53922e13a640772abae6d11cb6a5571f2c502200f509f700824f5e5526070270f7c4bdb641932f81b45b0bfd6ee36bb8335262d300d06092a864886f70d01010b0500038201010079efbc31b30bfa5b537ee247bbf2ea6ec6735c9fc3f252a86b7fae8b19c9a0f07421983cc1103eadae148fbe0566a1fd27e6601e65709134db43403caa9e5864405d0912ee274fa6b143768d58cb3e219e029a4be5b379acdab9b043eeb169dd8f5d71a16cd02f20e1fc956ef20e0cebad0cbd9e0dc772ef84a662f2f67b30e06a6204e2443befdc43d086c604bc3936ce9dea65beaa92c0df37bba688861c7bd7fdb10ea1a400766e1c609ce42da82ab163fcbfe9b40830cf99cc74d750ef28b2180af23543c941ebdb6381a89e1a3fabb4b55acc82892a2bccae37c102ad7bfcf18c4bba9a94563a5252e64a23c82a483292e2324a008582fffb568a1e5c6f), CertificateDer(0x3082050b308202f3a00302010202107ff005a07c4cded100ad9d66a5107b98300d06092a864886f70d01010b05003047310b300906035504061302555331223020060355040a1319476f6f676c65205472757374205365727669636573204c4c43311430120603550403130b47545320526f6f74205231301e170d3233313231333039303030305a170d3239303232303134303030305a303b310b3009060355040613025553311e301c060355040a1315476f6f676c65205472757374205365727669636573310c300a0603550403130357523230820122300d06092a864886f70d01010105000382010f003082010a0282010100a9ff9c7f451e70a8539fcad9e50dde4657577dbc8f9a5aac46f1849abb91dbc9fb2f01fb920900165ea01cf8c1abf9782f4accd885a2d8593c0ed318fbb1f5240d26eeb65b64767c14c72f7acea84cb7f4d908fcdf87233520a8e269e28c4e3fb159fa60a21eb3c920531982ca36536d604de90091fc768d5c080f0ac2dcf1736bc5136e0a4f7ac2f2021c2eb46383da31f62d7530b2fbabc26edba9c00eb9f967d4c3255774eb05b4e98eb5de28cdcc7a14e47103cb4d612e6157c519a90b98841ae87929d9b28d2fff576a66e0ceab95a82996637012671e3ae1dbb02171d77c9efdaa176efe2bfb381714d166a7af9ab570ccc863813a8cc02aa97637cee30203010001a381fe3081fb300e0603551d0f0101ff040403020186301d0603551d250416301406082b0601050507030106082b0601050507030230120603551d130101ff040830060101ff020100301d0603551d0e04160414de1b1eed7915d43e3724c321bbec34396d42b230301f0603551d23041830168014e4af2b26711a2b4827852f52662ceff08913713e303406082b0601050507010104283026302406082b060105050730028618687474703a2f2f692e706b692e676f6f672f72312e637274302b0603551d1f042430223020a01ea01c861a687474703a2f2f632e706b692e676f6f672f722f72312e63726c30130603551d20040c300a3008060667810c010201300d06092a864886f70d01010b0500038202010045758be51f3b4413961aab58f135c96f3dd2d0334a8633ba57514feec434da16124cbf139f0dd454e94879c0303c9425f21af4ba3294b633720b85ee0911253494e16f42db829b7b7f2a9aa9ff7fa9d2de4a20cbb3fb0303b8f80705da59922f184698ceaf72be2426b11e004dbd08ad9341440abbc7d50185bf9357e3df7412530e1125d39bdcdecb276eb3c2b9336239c2e035e15ba7092e19cb912a765cf1dfca238440a56fff9a41e0b5ef32d185aeaf2509f062c56ec2c86e32fdb8dae2ce4a914af385554eb175d648332f6f84d9125c9fd4719863258d695c0a6b7df241bde8bb8fe422d79d6545e84c0a87dae96066880e1fc7e14e56c576ffb47a5769f202220926411dda74a2e529f3c49ae55dd6aa7afde1b72b6638fbe82966baefa0132ff8737ef0da40111c5ddd8fa6fcbedbbe56f8329c1f41416d7eb6c5ebc68b36b7178c9dcf197a349f2193c47e7435d2aafd4c6d14f5c9b0795b493cf3bf1748e8ef9a26130c87f273d69cc5526b63f7329078a96beb5ed693a1bfbc183d8b59f68ac6055e5218e266e0dac1dcad5a25aaf445fcf10b78a4afb0f273a430a834c1537f4296e54841eb90460c06dccb92c65ef3444443462946a0a6fcb98e392739b15ae2b1adfc13ff8efc26e1d4fe84f1505a8e976b2d2a79fb4064eaf33dbd5be1a004b097481c42f5ea5a1ccd26c851ff14996789725f1decad5add), CertificateDer(0x308205623082044aa003020102021077bd0d6cdb36f91aea210fc4f058d30d300d06092a864886f70d01010b05003057310b300906035504061302424531193017060355040a1310476c6f62616c5369676e206e762d73613110300e060355040b1307526f6f74204341311b301906035504031312476c6f62616c5369676e20526f6f74204341301e170d3230303631393030303034325a170d3238303132383030303034325a3047310b300906035504061302555331223020060355040a1319476f6f676c65205472757374205365727669636573204c4c43311430120603550403130b47545320526f6f7420523130820222300d06092a864886f70d01010105000382020f003082020a0282020100b611028b1ee3a1779b3bdcbf943eb795a7403ca1fd82f97d32068271f6f68c7ffbe8dbbc6a2e9797a38c4bf92bf6b1f9ce841db1f9c597deefb9f2a3e9bc12895ea7aa52abf82327cba4b19c63dbd7997ef00a5eeb68a6f4c65a470d4d1033e34eb113a3c8186c4becfc0990df9d6429252307a1b4d23d2e60e0cfd20987bbcd48f04dc2c27a888abbbacf5919d6af8fb007b09e31f182c1c0df2ea66d6c190eb5d87e261a45033db079a49428ad0f7f26e5a808fe96e83c689453ee833a882b159609b2e07a8c2e75d69ceba756648f964f68ae3d97c2848fc0bc40c00b5cbdf687b3356cac18507f84e04ccd92d320e933bc5299af32b529b3252ab448f972e1ca64f7e682108de89dc28a88fa38668afc63f901f978fd7b5c77fa7687faecdfb10e799557b4bd26efd601d1eb160abb8e0bb5c5c58a55abd3acea914b29cc19a432254e2af16544d002ceaace49b4ea9f7c83b0407be743aba76ca38f7d8981fa4ca5ffd58ec3ce4be0b5d8b38e45cf76c0ed402bfd530fb0a7d53b0db18aa203de31adcc77ea6f7b3ed6df912212e6befad832fc1063145172de5dd61693bd296833ef3a66ec078a26df13d757657827de5e491400a2007f9aa821b6a9b195b0a5b90d1611dac76c483c40e07e0d5acd563cd19705b9cb4bed394b9cc43fd255136e24b0d671faf4c1bacced1bf5fe8141d800983d3ac8ae7a98371805950203010001a382013830820134300e0603551d0f0101ff040403020186300f0603551d130101ff040530030101ff301d0603551d0e04160414e4af2b26711a2b4827852f52662ceff08913713e301f0603551d23041830168014607b661a450d97ca89502f7d04cd34a8fffcfd4b306006082b0601050507010104543052302506082b060105050730018619687474703a2f2f6f6373702e706b692e676f6f672f67737231302906082b06010505073002861d687474703a2f2f706b692e676f6f672f677372312f677372312e63727430320603551d1f042b30293027a025a0238621687474703a2f2f63726c2e706b692e676f6f672f677372312f677372312e63726c303b0603551d20043430323008060667810c0102013008060667810c010202300d060b2b06010401d67902050302300d060b2b06010401d67902050303300d06092a864886f70d01010b0500038201010034a41eb128a3d0b47617a6317a21e9d1523ec8db74164188b83d351dede4ff93e15c5fabbbea7ccfdbe40dd18b57f2266f5bbe17466894376f6b7ac8c01837fa2551acec68bfb2c849fd5a9aca0123ac84802b028c9997eb496a8c75d7c7deb2c9979f5848570e35a1e41ad6fd6f83816fef8ccf97afc0852af0f54e6909912de168b8c12b73e9d4d9fc22c0371f0b661d49ed02558f67e132d7d326bf70e33df4676d3d7ce53488e332faa76e066a6fbd8b91ee164be83ba9b337e7c344a47ed86cd7c746f5929be7d521be66921994556cd429b20dc1665be277494828ed9dd71a337253b38235cf628bc9248ba5b7390cbb7e2a41bf52cffca296b6c2823f)])    
+2025-12-30T02:31:44.596086Z DEBUG tlspingtest:tlsconnect{server="google.com" timeout=2s}: MdeNpdiag: tlsconnect server="google.com"
+2025-12-30T02:31:44.596420Z  INFO tlspingtest:tlsconnect{server="google.com" timeout=2s}: MdeNpdiag: return=Ok(Success)
+2025-12-30T02:31:44.907306Z DEBUG tlspingtest:tlsconnect{server="smartscreentestratings2.net" timeout=2s}: rustls::client::hs: No cached session for DnsName("smartscreentestratings2.net")    
+2025-12-30T02:31:44.907892Z DEBUG tlspingtest:tlsconnect{server="smartscreentestratings2.net" timeout=2s}: rustls::client::hs: Not resuming any session    
+2025-12-30T02:31:44.908005Z TRACE tlspingtest:tlsconnect{server="smartscreentestratings2.net" timeout=2s}: rustls::client::hs: Sending ClientHello Message {
+    version: TLSv1_0,
+    payload: Handshake {
+        parsed: HandshakeMessagePayload {
+            typ: ClientHello,
+            payload: ClientHello(
+                ClientHelloPayload {
+                    client_version: TLSv1_2,
+                    random: dbecd477b5d9f635735291e1a053d3bf265522fecd4ff62b75ab0fd0d5cc1cef,
+                    session_id: 7074d3f930edc392d794a0942e622bce5d68e6c974063e9faa852ac7ac5251be,
+                    cipher_suites: [
+                        TLS13_AES_256_GCM_SHA384,
+                        TLS13_AES_128_GCM_SHA256,
+                        TLS13_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,
+                        TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,
+                        TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256,
+                        TLS_EMPTY_RENEGOTIATION_INFO_SCSV,
+                    ],
+                    compression_methods: [
+                        Null,
+                    ],
+                    extensions: [
+                        ExtendedMasterSecretRequest,
+                        SupportedVersions(
+                            [
+                                TLSv1_3,
+                                TLSv1_2,
+                            ],
+                        ),
+                        NamedGroups(
+                            [
+                                X25519,
+                                secp256r1,
+                                secp384r1,
+                                X25519MLKEM768,
+                            ],
+                        ),
+                        KeyShare(
+                            [
+                                KeyShareEntry {
+                                    group: X25519,
+                                    payload: 66f313d647e6d589b6b5d49e0194bba7aaa99e9397d73962ac03cdaecfe8f56b,
+                                },
+                            ],
+                        ),
+                        PresharedKeyModes(
+                            [
+                                PSK_DHE_KE,
+                            ],
+                        ),
+                        CertificateStatusRequest(
+                            Ocsp(
+                                OcspCertificateStatusRequest {
+                                    responder_ids: [],
+                                    extensions: ,
+                                },
+                            ),
+                        ),
+                        EcPointFormats(
+                            [
+                                Uncompressed,
+                            ],
+                        ),
+                        SessionTicket(
+                            Request,
+                        ),
+                        SignatureAlgorithms(
+                            [
+                                ECDSA_NISTP384_SHA384,
+                                ECDSA_NISTP256_SHA256,
+                                ECDSA_NISTP521_SHA512,
+                                ED25519,
+                                RSA_PSS_SHA512,
+                                RSA_PSS_SHA384,
+                                RSA_PSS_SHA256,
+                                RSA_PKCS1_SHA512,
+                                RSA_PKCS1_SHA384,
+                                RSA_PKCS1_SHA256,
+                            ],
+                        ),
+                        ServerName(
+                            [
+                                ServerName {
+                                    typ: HostName,
+                                    payload: HostName(
+                                        DnsName(
+                                            "smartscreentestratings2.net",
+                                        ),
+                                    ),
+                                },
+                            ],
+                        ),
+                    ],
+                },
+            ),
+        },
+        encoded: 010000f90303dbecd477b5d9f635735291e1a053d3bf265522fecd4ff62b75ab0fd0d5cc1cef207074d3f930edc392d794a0942e622bce5d68e6c974063e9faa852ac7ac5251be0014130213011303c02cc02bcca9c030c02fcca800ff0100009c00170000002b00050403040303000a000a0008001d0017001811ec003300260024001d002066f313d647e6d589b6b5d49e0194bba7aaa99e9397d73962ac03cdaecfe8f56b002d00020101000500050100000000000b0002010000230000000d00160014050304030603080708060805080406010501040100000020001e00001b736d61727473637265656e74657374726174696e6773322e6e6574,
+    },
+}    
+2025-12-30T02:31:45.776121Z DEBUG tlspingtest:tlsconnect{server="smartscreentestratings2.net" timeout=2s}: MdeNpdiag: tlsconnect server="smartscreentestratings2.net" error=Custom { kind: InvalidData, error: AlertReceived(HandshakeFailure) }
+2025-12-30T02:31:45.776320Z  INFO tlspingtest:tlsconnect{server="smartscreentestratings2.net" timeout=2s}: MdeNpdiag: return=Ok(Failed)
+2025-12-30T02:31:45.776373Z  INFO tlspingtest: MdeNpdiag: return=Ok(())
+2025-12-30T02:31:45.777624Z  INFO MdeNpdiag: return=Ok(())

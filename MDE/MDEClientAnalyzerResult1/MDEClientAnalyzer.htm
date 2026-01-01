@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html><head><title>MDE Client Analyzer Results</title><style>
+					h1 { font-family: "Segoe UI", Frutiger, "Frutiger Linotype", "Dejavu Sans", "Helvetica Neue", Arial, sans-serif; font-size: 32px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 26.4px; }
+					h2 { font-family: "Segoe UI", Frutiger, "Frutiger Linotype", "Dejavu Sans", "Helvetica Neue", Arial, sans-serif; font-size: 24px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 20.9px; }
+					h3 { font-family: "Segoe UI", Frutiger, "Frutiger Linotype", "Dejavu Sans", "Helvetica Neue", Arial, sans-serif; font-size: 20px; font-style: normal; font-variant: normal; font-weight: 700; line-height: 15.4px; }
+					p { font-family: "Segoe UI", Frutiger, "Frutiger Linotype", "Dejavu Sans", "Helvetica Neue", Arial, sans-serif; font-size: 14px; font-style: normal; font-variant: normal; font-weight: 400; line-height: 20px; }
+
+					table {
+					display: table;
+					font-family: Segoe UI,Frutiger,Frutiger Linotype,Dejavu Sans,Helvetica Neue,Arial,sans-serif;
+					font-size: 14px;
+					padding: 10px;
+					border: 1px solid black;
+					border-collapse: collapse;
+					border-collapse: collapse;
+					border-spacing: 0;
+					border: 1px solid #ddd;
+					width: 90%;
+					}
+
+					th, td {
+					text-align: left;
+					padding: 8px;
+					}
+					tr:nth-child(even){background-color: #f2f2f2}
+
+					*, :after, :before {
+					box-sizing: border-box;
+					}
+					.event-severity {
+					position: relative;
+					padding-left: 34px;
+					display: inline-block;
+					line-height: 14px;
+					height: 14px;
+					}
+					.event-severity:before {
+					content: '';
+					display: block;
+					position: absolute;
+					left: 0;
+					top: 0;
+					height: 8px;
+					transform: translateY(50%);
+					width: 26px;
+					background: repeating-linear-gradient(to right,#d9d9d9,#d9d9d9 8px,transparent 8px,transparent 9px);
+					}
+					.event-severity:after {
+					content: '';
+					display: block;
+					position: absolute;
+					left: 0;
+					top: 0;
+					height: 8px;
+					transform: translateY(50%);
+					}
+					.event-severity.event-severity-high:after {
+					width: 26px;
+					background: repeating-linear-gradient(to right,#900,#900 8px,transparent 8px,transparent 9px);
+					}
+					.event-severity.event-severity-low:after {
+					width: 8px;
+					background: repeating-linear-gradient(to right,#f56a00,#f56a00 8px,transparent 8px,transparent 9px);
+					}
+					.event-severity.event-severity-informational:after {
+					width: -1px;
+					background: repeating-linear-gradient(to right,#d9d9d9,#d9d9d9 8px,transparent 8px,transparent 9px);
+					}
+					.event-severity.event-severity-medium:after {
+					width: 17px;
+					background: repeating-linear-gradient(to right,#f56a00,#f56a00 8px,transparent 8px,transparent 9px);
+					}
+					.collapsible{
+					background-color: #FFFFFF;
+					cursor: pointer;
+					padding: 18px;
+					border: none;
+					text-align: left;
+					outline: none;
+					height: 80px;
+					width: 400px;
+					}
+          .container{
+          width: 100%;
+					clear: both;
+					float: left;
+					}
+					.childContainer{
+					width: 50%;
+					float: left;
+					}
+					.beforeResult{
+					width: 300px;
+					}
+					.collapsible:after {
+					content: '̭';
+					float: right;
+					margin-top: -80px;
+					font-size: 50px;
+					}
+					.collapsible.active:after {
+					content: '̬';
+					}
+					.results{
+					width:98%;
+					}
+					.details{
+					width:97%;
+					}
+
+				</style></head><body><h1>MDE Client Analyzer Results</h1><div><p><b>Script Version: </b>
+      03Dec2025
+     | <b>Script RunTime: </b>
+      29/12/2025 11:27:32  -03:00
+     | <b></b> | <b></b></p></div><button type="button" class="collapsible"><h2>Device Information</h2></button><div style="display: block;"><div class="container"><div class="childContainer"><h3>General Device Details</h3><table class="details"><tr><th width="350px">Device Host Name</th><td>NB-ISP-5Z8B294</td></tr><tr><th width="350px">Device Domain Name</th><td>isp.corp</td></tr><tr><th width="350px">Device Operating System</th><td>Microsoft Windows 11 Pro</td></tr><tr><th width="350px">OS build number</th><td>Microsoft Windows NT 10.0.26100.0.7462</td></tr><tr><th width="350px">OS Edition</th><td>Client</td></tr><tr><th width="350px">OS Architecture</th><td>64 bits</td></tr><tr><th width="350px">SystemBootTime</th><td>12/29/2025 11:19:45</td></tr><tr><th width="350px">Streamlined Connectivity Readiness (Preview)</th><td><span style="color:green">READY</span></td></tr><tr><th width="350px">System-wide WinHTTP proxy</th><td>    Acesso direto (nenhum servidor proxy).</td></tr></table><br /></div><div class="childContainer"><h3>Device Configuration Management Details</h3><table class="details"><tr><th width="350px">Domain Joined</th><td>YES</td></tr><tr><th width="350px">Azure AD Joined</th><td>NO</td></tr><tr><th width="350px">Workplace Joined</th><td>NO</td></tr><tr><th width="350px">SCP Configuration Type</th><td>Client</td></tr><tr><th width="350px">SCP Tenant Name</th><td>attps.onmicrosoft.com</td></tr><tr><th width="350px">SCP Tenant ID</th><td>
+      </td></tr></table><br /></div></div><div class="container"><div class="childContainer"><h3>AV Component Details</h3><table class="details"><tr><th width="350px">Defender AV Service Status</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Windows Security Center Service Status</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Windows Security Health Service Status</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Defender AV mode</th><td><span style="color:green">Active</span></td></tr><tr><th width="350px">Defender Network Inspection Service</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Defender Network Inspection Driver</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Defender AV Platform Version</th><td><span style="color:green">4.18.25110.6</span></td></tr><tr><th width="350px">Defender AV Security Intelligence Version</th><td><span style="color:green">1.443.395.0</span></td></tr><tr><th width="350px">Defender AV engine Version</th><td><span style="color:green">1.1.25110.1</span></td></tr><tr><th width="350px">Defender Is Tamper Protected</th><td><span style="color:green">True</span></td></tr><tr><th width="350px">Defender Tamper Protection Source</th><td>ATP</td></tr><tr><th width="350px">Defender Is Tamper Protection Exclusions Enabled</th><td>False</td></tr><tr><th width="350px">Defender Network Protection Mode</th><td>Block Mode</td></tr><tr><th width="350px">URL Custom Indicator Creation Date</th><td>12/29/2025 23:08:44</td></tr><tr><th width="350px">DisableAntiSpyware</th><td><span style="color:green">0</span></td></tr><tr><th width="350px">SmartLockerMode</th><td><span style="color:green">0</span></td></tr></table><br /></div><div class="childContainer"><h3>EDR Component Details</h3><table class="details"><tr><th width="350px">Device ID</th><td>529df22701763ec5caca0707f903564229782491</td></tr><tr><th width="350px">Organization Id</th><td>2ae8c93f-8fde-47b8-badc-4b8501658e9c</td></tr><tr><th width="350px">Sense version</th><td>10.8805.27858.1000</td></tr><tr><th width="350px">Sense Configuration version</th><td>10.8805.main.2025.12.28.01.gr</td></tr><tr><th width="350px">DiagTrack (UTC) Service Status</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Microsoft Account Sign-in Assistant Start Type</th><td>Manual</td></tr><tr><th width="350px">Anti-Spoofing capability deployed</th><td>YES</td></tr><tr><th width="350px">MachineAuth ID</th><td>529df22701763ec5caca0707f903564229782491</td></tr><tr><th width="350px">Anti-Spoofing State GUID</th><td>66748D4C-F662-482E-8EAE-F8D73CD9AFED</td></tr><tr><th width="350px">Sense Service Discovered Proxy</th><td>Proxy config: Method=Direct, address=</td></tr><tr><th width="350px">Device Datacenter Location</th><td>US</td></tr><tr><th width="350px">Device Onboarded via Streamlined Connectivity</th><td>NO</td></tr><tr><th width="350px">Sense service Status</th><td><span style="color:green">Running</span></td></tr><tr><th width="350px">Sense service StartType</th><td>Automatic</td></tr></table><br /></div></div></div><div><hr /><div><button type="button" class="collapsible"><h2>Check Results Summary</h2></button><div style="display: block;"><table class="beforeResult"><tr><th width="120px"><span class="event-severity event-severity-high"><span>Error</span></span></th><th width="120px"><span class="event-severity event-severity-medium"><span>Warning</span></span></th><th width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></th></tr><tr><td>1</td><td>0</td><td>10</td></tr></table></div><br /><button type="button" class="collapsible"><h2>Detailed Results</h2></button><div style="display: block;"><table class="results"><tr><th width="120px">Category</th><th width="120px">Severity</th><th width="80px">Id</th><th width="200px">Test Name</th><th>Results</th><th>Guidance</th></tr><tr><td>Environment</td><td width="120px"><span class="event-severity event-severity-high"><span>Error</span></span></td><td>112008</td><td width="180px">Updates</td><td>System does not have full control to the System TEMP enviroment variable.</td><td width="400px">Make sure system has full access to TEMP enviroment variable.</td></tr><tr><td>Configuration</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>120037</td><td width="180px">AntiSpoofingStable</td><td>Device is anti-spoofing capable and in a stable state</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130017</td><td width="180px">EDRCloud CnC</td><td>Test connection to the Microsoft Defender for Endpoint (CnC) cloud service URLs completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130018</td><td width="180px">EDRCloud Cyber</td><td>Test connection to the Microsoft Defender for Endpoint (Cyber) cloud service URLs completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130019</td><td width="180px">EDRCloud AutoIR</td><td>Test connection to the Microsoft Defender for Endpoint (AutoIR) cloud service URLs completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130020</td><td width="180px">AVCloud SampleUpload</td><td>Test connection to the Microsoft Defender for Endpoint (SampleUpload) cloud service URLs completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130021</td><td width="180px">EDRCloud MdeConfigMgr</td><td>Test connection to the Microsoft Defender for Endpoint (MdeConfigMgr) cloud service URLs completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130011</td><td width="180px">AVCloud</td><td>Test connection to the Microsoft Defender Antivirus cloud service completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130012</td><td width="180px">AVCloud</td><td>Current network connection is not metered.</td><td width="400px">N/A</td></tr><tr><td>Connectivity</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>130010</td><td width="180px">CertRevocation</td><td>Certificate validation for the Defender for Endpoint cloud service completed successfully.</td><td width="400px">N/A</td></tr><tr><td>Environment</td><td width="120px"><span class="event-severity event-severity-informational"><span>Informational</span></span></td><td>110005</td><td width="180px">CheckPPL</td><td>The sensor on this device is PPL protected as expected</td><td width="400px">N/A</td></tr><tr><td>
+      </td><td width="120px" /><td></td><td width="180px">
+      </td><td>
+      </td><td width="400px">
+      </td></tr></table></div></div></div><script type="text/javascript" defer="true"><!--
+					
+					var collapsible = document.getElementsByClassName("collapsible");
+					for (var i = 0; i < collapsible.length; i++){
+						collapsible[i].addEventListener("click", function() {
+							this.classList.toggle("active");
+							var content = this.nextElementSibling;
+							if (content.style.display === "block") {
+								content.style.display = "none";
+							} else {
+								content.style.display = "block";
+							}
+						});
+					}
+					
+					--></script></body></html>

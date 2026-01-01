@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MDEResults>
+  <general>
+    <PSlanguageMode displayName="PowerShell Language mode: ">
+      <value>FullLanguage</value>
+    </PSlanguageMode>
+    <scriptVersion displayName="Script Version: ">
+      <value>03Dec2025</value>
+    </scriptVersion>
+    <scriptRunTime displayName="Script RunTime: ">
+      <value>29/12/2025 11:27:32  -03:00</value>
+    </scriptRunTime>
+  </general>
+  <devInfo>
+    <deviceName displayName="Device Host Name">
+      <value>NB-ISP-5Z8B294</value>
+    </deviceName>
+    <domainName displayName="Device Domain Name">
+      <value>isp.corp</value>
+    </domainName>
+    <OSName displayName="Device Operating System">
+      <value>Microsoft Windows 11 Pro</value>
+    </OSName>
+    <OSBuild displayName="OS build number">
+      <value>Microsoft Windows NT 10.0.26100.0.7462</value>
+    </OSBuild>
+    <Edition displayName="OS Edition">
+      <value>Client</value>
+    </Edition>
+    <Architecture displayName="OS Architecture">
+      <value>64 bits</value>
+    </Architecture>
+    <SystemBootTime displayName="SystemBootTime">
+      <value>12/29/2025 11:19:45</value>
+    </SystemBootTime>
+    <SimplifiedConnectivity displayName="Streamlined Connectivity Readiness (Preview)">
+      <value>READY</value>
+      <alert>None</alert>
+    </SimplifiedConnectivity>
+    <SystemWideProxy displayName="System-wide WinHTTP proxy">
+      <value>    Acesso direto (nenhum servidor proxy).</value>
+    </SystemWideProxy>
+  </devInfo>
+  <EDRCompInfo>
+    <DeviceId displayName="Device ID">
+      <value>529df22701763ec5caca0707f903564229782491</value>
+    </DeviceId>
+    <OrgId displayName="Organization Id">
+      <value>2ae8c93f-8fde-47b8-badc-4b8501658e9c</value>
+    </OrgId>
+    <SenseVersion displayName="Sense version">
+      <value>10.8805.27858.1000</value>
+    </SenseVersion>
+    <SenseConfigVersion displayName="Sense Configuration version">
+      <value>10.8805.main.2025.12.28.01.gr</value>
+    </SenseConfigVersion>
+    <UTCServiceStatus displayName="DiagTrack (UTC) Service Status">
+      <value>Running</value>
+      <alert>None</alert>
+    </UTCServiceStatus>
+    <WLIDServiceStartType displayName="Microsoft Account Sign-in Assistant Start Type">
+      <value>Manual</value>
+    </WLIDServiceStartType>
+    <AFState displayName="Anti-Spoofing capability deployed">
+      <value>YES</value>
+    </AFState>
+    <MachineAuthId displayName="MachineAuth ID">
+      <value>529df22701763ec5caca0707f903564229782491</value>
+    </MachineAuthId>
+    <StateReg displayName="Anti-Spoofing State GUID">
+      <value>66748D4C-F662-482E-8EAE-F8D73CD9AFED</value>
+    </StateReg>
+    <SenseProxyConfig displayName="Sense Service Discovered Proxy">
+      <value>Proxy config: Method=Direct, address=</value>
+    </SenseProxyConfig>
+    <Location displayName="Device Datacenter Location">
+      <value>US</value>
+    </Location>
+    <SimplifiedConnectivity displayName="Device Onboarded via Streamlined Connectivity">
+      <value>NO</value>
+    </SimplifiedConnectivity>
+    <SenseServiceStatus displayName="Sense service Status">
+      <value>Running</value>
+      <alert>None</alert>
+    </SenseServiceStatus>
+    <SenseStartType displayName="Sense service StartType">
+      <value>Automatic</value>
+    </SenseStartType>
+  </EDRCompInfo>
+  <MDEDevConfig>
+    <DomainJoined displayName="Domain Joined">
+      <value>YES</value>
+    </DomainJoined>
+    <AzureADJoined displayName="Azure AD Joined">
+      <value>NO</value>
+    </AzureADJoined>
+    <WorkplaceJoined displayName="Workplace Joined">
+      <value>NO</value>
+    </WorkplaceJoined>
+    <SCPClientSide displayName="SCP Configuration Type">
+      <value>Client</value>
+    </SCPClientSide>
+    <SCPTenantName displayName="SCP Tenant Name">
+      <value>attps.onmicrosoft.com</value>
+    </SCPTenantName>
+    <SCPTenantID displayName="SCP Tenant ID">
+      <value>
+      </value>
+    </SCPTenantID>
+  </MDEDevConfig>
+  <AVCompInfo>
+    <DefenderServiceStatus displayName="Defender AV Service Status">
+      <value>Running</value>
+      <alert>None</alert>
+    </DefenderServiceStatus>
+    <WindowsSecurityCenter displayName="Windows Security Center Service Status">
+      <value>Running</value>
+      <alert>None</alert>
+    </WindowsSecurityCenter>
+    <SecurityHealthService displayName="Windows Security Health Service Status">
+      <value>Running</value>
+      <alert>None</alert>
+    </SecurityHealthService>
+    <DefenderState displayName="Defender AV mode">
+      <value>Active</value>
+      <alert>None</alert>
+    </DefenderState>
+    <NetworkProtectionState displayName="Defender Network Inspection Service">
+      <value>Running</value>
+      <alert>None</alert>
+    </NetworkProtectionState>
+    <NetworkProtectionState displayName="Defender Network Inspection Driver">
+      <value>Running</value>
+      <alert>None</alert>
+    </NetworkProtectionState>
+    <AVPlatformVersion displayName="Defender AV Platform Version">
+      <value>4.18.25110.6</value>
+      <alert>None</alert>
+    </AVPlatformVersion>
+    <AVSignatureVersion displayName="Defender AV Security Intelligence Version">
+      <value>1.443.395.0</value>
+      <alert>None</alert>
+    </AVSignatureVersion>
+    <AVEngineVersion displayName="Defender AV engine Version">
+      <value>1.1.25110.1</value>
+      <alert>None</alert>
+    </AVEngineVersion>
+    <DefenderState displayName="Defender Is Tamper Protected">
+      <value>True</value>
+      <alert>None</alert>
+    </DefenderState>
+    <DefenderState displayName="Defender Tamper Protection Source">
+      <value>ATP</value>
+    </DefenderState>
+    <DefenderState displayName="Defender Is Tamper Protection Exclusions Enabled">
+      <value>False</value>
+    </DefenderState>
+    <NetworkProtectionState displayName="Defender Network Protection Mode">
+      <value>Block Mode</value>
+    </NetworkProtectionState>
+    <NetworkProtectionState displayName="URL Custom Indicator Creation Date">
+      <value>12/29/2025 23:08:44</value>
+    </NetworkProtectionState>
+    <DisableAntiSpyware displayName="DisableAntiSpyware">
+      <value>0</value>
+      <alert>None</alert>
+    </DisableAntiSpyware>
+    <SmartLockerMode displayName="SmartLockerMode">
+      <value>0</value>
+      <alert>None</alert>
+    </SmartLockerMode>
+  </AVCompInfo>
+  <events>
+    <event id="112008">
+      <severity>Error</severity>
+      <category>Environment</category>
+      <check>Updates</check>
+      <checkresult>System does not have full control to the System TEMP enviroment variable.</checkresult>
+      <guidance>Make sure system has full access to TEMP enviroment variable.</guidance>
+    </event>
+    <event id="120037">
+      <severity>Informational</severity>
+      <category>Configuration</category>
+      <check>AntiSpoofingStable</check>
+      <checkresult>Device is anti-spoofing capable and in a stable state</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130017">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>EDRCloud CnC</check>
+      <checkresult>Test connection to the Microsoft Defender for Endpoint (CnC) cloud service URLs completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130018">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>EDRCloud Cyber</check>
+      <checkresult>Test connection to the Microsoft Defender for Endpoint (Cyber) cloud service URLs completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130019">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>EDRCloud AutoIR</check>
+      <checkresult>Test connection to the Microsoft Defender for Endpoint (AutoIR) cloud service URLs completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130020">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>AVCloud SampleUpload</check>
+      <checkresult>Test connection to the Microsoft Defender for Endpoint (SampleUpload) cloud service URLs completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130021">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>EDRCloud MdeConfigMgr</check>
+      <checkresult>Test connection to the Microsoft Defender for Endpoint (MdeConfigMgr) cloud service URLs completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="">
+      <severity>
+      </severity>
+      <category>
+      </category>
+      <check>
+      </check>
+      <checkresult>
+      </checkresult>
+      <guidance>
+      </guidance>
+    </event>
+    <event id="130011">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>AVCloud</check>
+      <checkresult>Test connection to the Microsoft Defender Antivirus cloud service completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130012">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>AVCloud</check>
+      <checkresult>Current network connection is not metered.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="130010">
+      <severity>Informational</severity>
+      <category>Connectivity</category>
+      <check>CertRevocation</check>
+      <checkresult>Certificate validation for the Defender for Endpoint cloud service completed successfully.</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+    <event id="110005">
+      <severity>Informational</severity>
+      <category>Environment</category>
+      <check>CheckPPL</check>
+      <checkresult>The sensor on this device is PPL protected as expected</checkresult>
+      <guidance>N/A</guidance>
+    </event>
+  </events>
+</MDEResults>

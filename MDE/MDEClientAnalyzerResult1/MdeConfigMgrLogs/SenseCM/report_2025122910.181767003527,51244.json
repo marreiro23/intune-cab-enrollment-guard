@@ -1,0 +1,232 @@
+{
+    "policyInfo":  [
+                       {
+                           "policyId":  "65fbaa0f-ca75-fca7-a4c1-677db53cc9da",
+                           "reportChecksum":  "267CDDCB4F532295BD529E6A69D3E77DE440B5BBED8EF25638DB0BD09DCA36A4",
+                           "policyChecksum":  "f41bdf55c21e8d31864cf2a8d2451717d34f9467ebe662ca72110491206285f5:6c323b1c-4f63-4552-a20f-6d0da0bbf032:IntuneMDE#67e809ff-6f19-4b30-8b80-6c9d8079721b:5d302a96-40ca-4ba9-bf4d-115bbd7b4379:56",
+                           "intentType":  "Apply",
+                           "settings":  [
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.DisableDnsOverTcpParsing",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.DisableHttpParsing",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.DisableLocalAdminMerge",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.DisableSshParsing",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.DisableTlsParsing",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.EnableDnsSinkhole",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.EngineUpdatesChannel",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.PlatformUpdatesChannel",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.SecurityIntelligenceUpdatesChannel",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.AllowDatagramProcessingOnWinServer",
+                                                "value":  "NotRecognized"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.AllowNetworkProtectionDownLevel",
+                                                "value":  "NotRecognized"
+                                            }
+                                        ]
+                       },
+                       {
+                           "policyId":  "a2bac658-b57d-bd54-585b-2c525b6acf82",
+                           "reportChecksum":  "5D9843129272E8F3294AAD947D564CB82331839B28289C65E591AF5840D33065",
+                           "policyChecksum":  "9b5c24914d05416046094776e56c7342e8c4f0839fd336ce437af715d1754301:6c323b1c-4f63-4552-a20f-6d0da0bbf032:IntuneMDE#67e809ff-6f19-4b30-8b80-6c9d8079721b:5d302a96-40ca-4ba9-bf4d-115bbd7b4379:56",
+                           "intentType":  "Apply",
+                           "settings":  [
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowArchiveScanning",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowBehaviorMonitoring",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowCloudProtection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowEmailScanning",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowFullScanOnMappedNetworkDrives",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowFullScanRemovableDriveScanning",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowIOAVProtection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowOnAccessProtection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowRealtimeMonitoring",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowScanningNetworkFiles",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowScriptScanning",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowUserUIAccess",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AvgCPULoadFactor",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.CheckForSignaturesBeforeRunningScan",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.CloudBlockLevel",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.DisableCatchupFullScan",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.DisableCatchupQuickScan",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.EnableLowCPUPriority",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.EnableNetworkProtection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ExcludedPaths",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ExcludedProcesses",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.PUAProtection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.RealTimeScanDirection",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ScanParameter",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ScheduleScanDay",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ScheduleScanTime",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.SignatureUpdateInterval",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.SubmitSamplesConsent",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.ThreatSeverityDefaultAction",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AllowIntrusionPreventionSystem",
+                                                "value":  "NotRecognized"
+                                            }
+                                        ]
+                       },
+                       {
+                           "policyId":  "a377d76c-cf8c-7e17-0b14-a7856fd47cee",
+                           "reportChecksum":  "7F836759E5DF2246FD3B81B12BA1926E352DA231CDEE6BFC12474FE24B4FE431",
+                           "policyChecksum":  "56647c91843275725fba2618938bc4b7dc58bff0a4f27a720eb1f4fd17e8f2dc:6c323b1c-4f63-4552-a20f-6d0da0bbf032:IntuneMDE#c18c3dd4-70c0-4406-9e72-e8e5fcfd10a0:62e2579d-7359-436f-9c6a-c13c00659714:41",
+                           "intentType":  "Apply",
+                           "settings":  [
+                                            {
+                                                "name":  "Windows:Device:Defender.Configuration.ASROnlyPerRuleExclusions",
+                                                "value":  "Success"
+                                            }
+                                        ]
+                       },
+                       {
+                           "policyId":  "f6882952-7f3a-b8c1-023a-248b79893b10",
+                           "reportChecksum":  "941F7558FBF3347A53198F719AA81084F6225318930729C9E8B1884E934F7DBB",
+                           "policyChecksum":  "5337c5f4119b8cc9185b290635a8da4cc26b91797622e2e04740c18e313e5915:6c323b1c-4f63-4552-a20f-6d0da0bbf032:IntuneMDE#c18c3dd4-70c0-4406-9e72-e8e5fcfd10a0:62e2579d-7359-436f-9c6a-c13c00659714:40",
+                           "intentType":  "Apply",
+                           "settings":  [
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.AttackSurfaceReductionRules",
+                                                "value":  "NotApplicable"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:Policy.Config.Defender.EnableControlledFolderAccess",
+                                                "value":  "Success"
+                                            }
+                                        ]
+                       },
+                       {
+                           "policyId":  "61d3722c-0866-3a75-2cfa-b55bd45dafaf",
+                           "reportChecksum":  "2C5688C26FC5520D08E1464B1EF9716480A8201BAECB94101DF1BF43C2CED60B",
+                           "policyChecksum":  "5a563e8d85b8b73b5dbb29c92862b7fcd11deae3e08438af04bb09c0fa90e92b:6c323b1c-4f63-4552-a20f-6d0da0bbf032:IntuneMDE#2b5afa8c-2f83-4261-ab45-177f8e0a0927:19e839c5-968e-4de7-990b-90251553a126:2",
+                           "intentType":  "Apply",
+                           "settings":  [
+                                            {
+                                                "name":  "Windows:Device:WindowsAdvancedThreatProtection.Configuration.SampleSharing",
+                                                "value":  "Success"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:WindowsAdvancedThreatProtection.Configuration.TelemetryReportingFrequency",
+                                                "value":  "NotRecognized"
+                                            },
+                                            {
+                                                "name":  "Windows:Device:WindowsAdvancedThreatProtection.Onboarding",
+                                                "value":  "NotRecognized"
+                                            }
+                                        ]
+                       }
+                   ]
+}

@@ -1,0 +1,51 @@
+﻿[
+    {
+        "allocationBaseAddress":  "0x00007FF8C29F0000",
+        "moduleImagePath":  "C:\\Program Files\\Windows Defender Advanced Threat Protection\\MsSense.dll",
+        "moduleSize":  13389824,
+        "pid":  5076,
+        "timestamp":  2882687221
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8B0E50000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.25110.6-0\\MpRtp.dll",
+        "moduleSize":  1249280,
+        "pid":  7696,
+        "timestamp":  2734217437
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8A0C20000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Definition Updates\\{616F645F-882B-4ECD-93D9-6EA5BBDAA310}\\mpengine.dll",
+        "moduleSize":  20971520,
+        "pid":  7696,
+        "timestamp":  321395245
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8B0F90000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.25110.6-0\\MpCommu.dll",
+        "moduleSize":  589824,
+        "pid":  7696,
+        "timestamp":  3820435053
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8D5980000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.25110.6-0\\MpOAV.dll",
+        "moduleSize":  663552,
+        "pid":  7696,
+        "timestamp":  2050011236
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8D45C0000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.25110.6-0\\MpSvc.dll",
+        "moduleSize":  6311936,
+        "pid":  7696,
+        "timestamp":  1913677266
+    },
+    {
+        "allocationBaseAddress":  "0x00007FF8DAA40000",
+        "moduleImagePath":  "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.25110.6-0\\MpClient.dll",
+        "moduleSize":  1818624,
+        "pid":  7696,
+        "timestamp":  2443125403
+    }
+]
